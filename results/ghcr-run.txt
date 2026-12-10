@@ -1,0 +1,19 @@
+Starting ExoMetrics pipeline
+
+Extracted 10 records
+Transformed 10 records
+Saved 10 planets to /app/output/cleaned_planets.csv
+Saved 2 discovery methods to /app/output/discovery_summary.csv
+
+Pipeline metrics:
+{
+    "records_read": 10,
+    "records_rejected": 0,
+    "records_written": 10,
+    "discovery_methods": 2,
+    "properties_calculated": 2,
+    "properties_unavailable": 8,
+    "elapsed_seconds": 0.026351
+}
+
+Pipeline completed successfully

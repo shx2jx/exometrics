@@ -305,3 +305,48 @@ The original astronomical data remains subject to its
 source's applicable terms and attribution requirements.
 
 See [LICENSE](LICENSE) for details.
+
+## Published Docker Image
+
+ExoMetrics is available through GitHub Container Registry.
+
+Image: `ghcr.io/shx2jx/exometrics:1.0.0`
+
+The published image can be downloaded and executed without
+cloning the repository or building the Docker image locally.
+
+```bash
+mkdir -p exometrics-output
+
+docker run --rm \
+    --user "$(id -u):$(id -g)" \
+    -v "$PWD/exometrics-output:/app/output" \
+    ghcr.io/shx2jx/exometrics:1.0.0
+```
+
+The command processes the fixed sample dataset and saves
+the generated CSV files and JSON metrics to the
+`exometrics-output/` directory.
+
+To process the full dataset:
+
+```bash
+docker run --rm \
+    --user "$(id -u):$(id -g)" \
+    -v "$PWD/exometrics-output:/app/output" \
+    ghcr.io/shx2jx/exometrics:1.0.0 \
+    python -m src.pipeline \
+    --input data/exoplanets.csv \
+    --output /app/output
+```
+
+To run the automated tests using the published image:
+
+```bash
+docker run --rm ghcr.io/shx2jx/exometrics:1.0.0 \
+    python -m pytest tests/ -v
+```
+
+Publishing and execution evidence is available in
+[results/ghcr-push.txt](results/ghcr-push.txt) and
+[results/ghcr-run.txt](results/ghcr-run.txt).
