@@ -350,3 +350,30 @@ docker run --rm ghcr.io/shx2jx/exometrics:1.0.0 \
 Publishing and execution evidence is available in
 [results/ghcr-push.txt](results/ghcr-push.txt) and
 [results/ghcr-run.txt](results/ghcr-run.txt).
+
+### Cross-Platform Reproducibility
+
+Local and AWS-generated discovery summaries are identical.
+The cleaned planetary datasets are numerically equivalent
+within a relative and absolute tolerance of 1e-12.
+
+Minor floating-point differences can occur across hardware
+platforms without affecting the scientific results.
+
+[Reproducibility verification](results/cloud/evidence/reproducibility.txt)
+
+
+### AWS Execution Screenshots
+
+**EC2 Instance**
+
+![EC2 Instance](results/cloud/screenshots/ec2-instance.png)
+
+**Successful Cloud Pipeline Execution**
+
+![Cloud Execution](results/cloud/screenshots/cloud-run.png)
+
+**Cloud Automated Testing**
+
+![Cloud Tests](results/cloud/screenshots/cloud-tests.png)
+
