@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
+
+# generated Docker full-run CSVs
+results/docker-full/*.csv

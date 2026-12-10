@@ -1,0 +1,19 @@
+Starting ExoMetrics pipeline
+
+Extracted 6476 records
+Transformed 6476 records
+Saved 6476 planets to /app/output/cleaned_planets.csv
+Saved 11 discovery methods to /app/output/discovery_summary.csv
+
+Pipeline metrics:
+{
+    "records_read": 6476,
+    "records_rejected": 0,
+    "records_written": 6476,
+    "discovery_methods": 11,
+    "properties_calculated": 5509,
+    "properties_unavailable": 967,
+    "elapsed_seconds": 0.18769
+}
+
+Pipeline completed successfully
