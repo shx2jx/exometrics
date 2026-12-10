@@ -1,0 +1,49 @@
+Thu Dec 10 04:44:56 UTC 2026
+ip-172-31-41-172.ec2.internal
+Linux ip-172-31-41-172.ec2.internal 6.18.65-133.194.amzn2023.x86_64 #2 SMP PREEMPT_DYNAMIC Tue Dec  8 18:32:58 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Amazon Linux"
+VERSION="2023"
+ID="amzn"
+ID_LIKE="fedora"
+VERSION_ID="2023"
+PLATFORM_ID="platform:al2023"
+PRETTY_NAME="Amazon Linux 2023.12.20261209"
+ANSI_COLOR="0;33"
+CPE_NAME="cpe:2.3:o:amazon:amazon_linux:2023"
+HOME_URL="https://aws.amazon.com/linux/amazon-linux-2023/"
+DOCUMENTATION_URL="https://docs.aws.amazon.com/linux/"
+SUPPORT_URL="https://aws.amazon.com/premiumsupport/"
+BUG_REPORT_URL="https://github.com/amazonlinux/amazon-linux-2023"
+VENDOR_NAME="AWS"
+VENDOR_URL="https://aws.amazon.com/"
+SUPPORT_END="2029-06-30"
+Client:
+ Version:           25.0.14
+ API version:       1.44
+ Go version:        go1.26.10-X:nodwarf5
+ Git commit:        0bab007
+ Built:             Wed Nov 11 00:00:00 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          25.0.18
+  API version:      1.44 (minimum version 1.24)
+  Go version:       go1.26.10-X:nodwarf5
+  Git commit:       eaa0057
+  Built:            Wed Nov 11 00:00:00 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          2.3.7+unknown
+  GitCommit:        
+ runc:
+  Version:          1.4.4
+  GitCommit:        6d1032fdfb7d3432125806826b50b37ac42b6b23
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+REPOSITORY                  TAG       IMAGE ID       CREATED          SIZE
+ghcr.io/shx2jx/exometrics   1.0.0     28ac2dd58f54   34 minutes ago   275MB
+hello-world                 latest    e2ac70e7319a   8 months ago     10.1kB

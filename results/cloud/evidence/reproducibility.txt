@@ -1,0 +1,4 @@
+Local and cloud datasets are numerically equivalent.
+Verified 6476 records and 19 columns.
+Discovery summaries are identical.
+Cloud reproducibility check passed.

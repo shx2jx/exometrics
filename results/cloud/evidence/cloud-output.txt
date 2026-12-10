@@ -1,0 +1,18 @@
+total 1.2M
+-rw-r--r--. 1 ec2-user ec2-user 1.2M Dec 10 04:45 cleaned_planets.csv
+-rw-r--r--. 1 ec2-user ec2-user 1.1K Dec 10 04:45 discovery_summary.csv
+-rw-r--r--. 1 ec2-user ec2-user  216 Dec 10 04:45 metrics.json
+{
+    "records_read": 6476,
+    "records_rejected": 0,
+    "records_written": 6476,
+    "discovery_methods": 11,
+    "properties_calculated": 5509,
+    "properties_unavailable": 967,
+    "elapsed_seconds": 0.184213
+}
+   6477 output/cleaned_planets.csv
+     12 output/discovery_summary.csv
+   6489 total
+d162037a4914f8c719cb1e3ce07c0ff326d89b0036885ad7053891cb854d1e2a  output/cleaned_planets.csv
+465d55ebf043280e2c433870d905f4b7c5d7b245c9454d3d0e87b136df00e559  output/discovery_summary.csv

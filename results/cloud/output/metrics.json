@@ -1,0 +1,9 @@
+{
+    "records_read": 6476,
+    "records_rejected": 0,
+    "records_written": 6476,
+    "discovery_methods": 11,
+    "properties_calculated": 5509,
+    "properties_unavailable": 967,
+    "elapsed_seconds": 0.184213
+}
