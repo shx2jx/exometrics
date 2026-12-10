@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760">
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10"
+      refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 Z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="760" fill="#f8fafc"/>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+
+    <text x="500" y="38" font-size="26" font-weight="bold" fill="#0f172a">
+      ExoMetrics
+    </text>
+
+    <text x="500" y="62" font-size="14" fill="#64748b">
+      Containerized Exoplanet ETL Pipeline
+    </text>
+
+    <!-- data source -->
+    <rect x="300" y="85" width="400" height="65" rx="10"
+      fill="#e2e8f0" stroke="#64748b"/>
+
+    <text x="500" y="110" font-size="17" font-weight="bold">
+      NASA Exoplanet Archive
+    </text>
+    <text x="500" y="132" font-size="13">
+      TAP API - Planetary Systems Composite Data
+    </text>
+
+    <path d="M500 150 V185" stroke="#475569"
+      stroke-width="2" marker-end="url(#arrow)"/>
+
+    <text x="580" y="172" font-size="12">CSV download</text>
+
+    <!-- input files -->
+    <rect x="300" y="190" width="400" height="60" rx="8"
+      fill="#ffffff" stroke="#64748b"/>
+
+    <text x="500" y="214" font-size="16" font-weight="bold">
+      Fixed Input Datasets
+    </text>
+    <text x="500" y="235" font-size="13">
+      exoplanets.csv (6,476) / sample.csv (10)
+    </text>
+
+    <!-- container boundary -->
+    <rect x="45" y="285" width="910" height="290" rx="15"
+      fill="#eff6ff" stroke="#2563eb"
+      stroke-width="2" stroke-dasharray="8 5"/>
+
+    <text x="500" y="310" font-size="17" font-weight="bold"
+      fill="#2563eb">
+      Docker Container - Python 3.12
+    </text>
+
+    <path d="M500 250 V270 H195 V345"
+      fill="none" stroke="#475569"
+      stroke-width="2" marker-end="url(#arrow)"/>
+
+    <text x="340" y="264" font-size="12">CSV files</text>
+
+    <!-- extract -->
+    <rect x="75" y="350" width="240" height="125" rx="10"
+      fill="#dbeafe" stroke="#2563eb"/>
+
+    <text x="195" y="375" font-size="17" font-weight="bold">
+      EXTRACT
+    </text>
+    <text x="195" y="398" font-size="13">extract.py</text>
+    <text x="195" y="423" font-size="13">Read CSV data</text>
+    <text x="195" y="444" font-size="13">Validate required columns</text>
+
+    <!-- transform -->
+    <rect x="380" y="350" width="240" height="125" rx="10"
+      fill="#dcfce7" stroke="#16a34a"/>
+
+    <text x="500" y="375" font-size="17" font-weight="bold">
+      TRANSFORM
+    </text>
+    <text x="500" y="398" font-size="13">transform.py</text>
+    <text x="500" y="419" font-size="13">Clean and convert data</text>
+    <text x="500" y="438" font-size="13">Density, gravity, escape velocity</text>
+    <text x="500" y="457" font-size="13">Discovery method statistics</text>
+
+    <!-- load -->
+    <rect x="685" y="350" width="240" height="125" rx="10"
+      fill="#fef3c7" stroke="#d97706"/>
+
+    <text x="805" y="375" font-size="17" font-weight="bold">
+      LOAD
+    </text>
+    <text x="805" y="398" font-size="13">load.py</text>
+    <text x="805" y="423" font-size="13">Write cleaned planet data</text>
+    <text x="805" y="444" font-size="13">Write discovery summary</text>
+
+    <path d="M315 412 H375" stroke="#475569"
+      stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="347" y="402" font-size="10">DataFrame</text>
+
+    <path d="M620 412 H680" stroke="#475569"
+      stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="652" y="402" font-size="10">DataFrames</text>
+
+    <!-- orchestration and testing -->
+    <rect x="75" y="495" width="545" height="55" rx="8"
+      fill="#ffffff" stroke="#94a3b8"/>
+
+    <text x="347" y="517" font-size="14" font-weight="bold">
+      pipeline.py - CLI and Orchestration
+    </text>
+    <text x="347" y="537" font-size="12">
+      Records read, rejected, written, and elapsed time
+    </text>
+
+    <rect x="685" y="495" width="240" height="55" rx="8"
+      fill="#ffffff" stroke="#94a3b8"/>
+
+    <text x="805" y="517" font-size="14" font-weight="bold">
+      Automated Testing
+    </text>
+    <text x="805" y="537" font-size="12">
+      pytest - 9 tests
+    </text>
+
+    <!-- output arrows -->
+    <path d="M805 475 H940 V595 H650 V625"
+      fill="none" stroke="#475569"
+      stroke-width="2" marker-end="url(#arrow)"/>
+
+    <path d="M347 550 V625"
+      stroke="#475569" stroke-width="2"
+      marker-end="url(#arrow)"/>
+
+    <text x="760" y="610" font-size="12">CSV / bind mount</text>
+    <text x="275" y="602" font-size="12">JSON metrics</text>
+
+    <!-- persistent output -->
+    <rect x="180" y="630" width="640" height="95" rx="10"
+      fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+
+    <text x="500" y="653" font-size="17" font-weight="bold">
+      Persistent Host Storage
+    </text>
+    <text x="500" y="675" font-size="13">cleaned_planets.csv</text>
+    <text x="500" y="693" font-size="13">discovery_summary.csv</text>
+    <text x="500" y="711" font-size="13">metrics.json</text>
+
+  </g>
+</svg>
