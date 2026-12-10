@@ -1,0 +1,12 @@
+discoverymethod,planet_count,first_discovery,latest_discovery,median_mass,median_radius,median_period,median_density,median_gravity,median_escape_velocity,density_count,percentage
+Transit,4801,2002,2026,6.99,2.46,7.973,2.69,11.213,18.586,4762,74.135
+Radial Velocity,1206,1995,2026,352.78,12.6,307.89,4.596,88.153,119.989,303,18.623
+Microlensing,296,2004,2026,195.0,12.5,3142.5,1.238,11.724,41.596,296,4.571
+Imaging,99,2004,2026,3893.408,12.442,33000.0,8.302,213.133,185.064,95,1.529
+Transit Timing Variations,29,2011,2026,69.922,9.7,41.287,1.788,10.041,29.789,27,0.448
+Eclipse Timing Variations,17,2009,2023,1760.778,12.9,3160.0,4.502,103.013,129.725,10,0.263
+Orbital Brightness Modulation,9,2011,2021,397.286,13.4,0.812,5.541,8.557,9.723,3,0.139
+Pulsar Timing,8,1992,2024,128.472,1.855,25.262,3.129,11.698,16.625,4,0.124
+Astrometry,8,2013,2026,6463.041,12.1,458.645,20.114,433.502,258.505,8,0.124
+Pulsation Timing Variations,2,2007,2016,2383.725,12.75,1005.0,,,,0,0.031
+Disk Kinematics,1,2019,2019,794.575,13.3,,1.862,44.112,86.462,1,0.015

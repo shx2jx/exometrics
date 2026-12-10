@@ -87,3 +87,31 @@ def transform(df):
     ) / 1000
 
     return df.reset_index(drop=True)
+
+def summarize(df):
+    # group planets by how they were discovered
+    summary = df.groupby("discoverymethod").agg(
+        planet_count=("pl_name", "count"),
+        first_discovery=("disc_year", "min"),
+        latest_discovery=("disc_year", "max"),
+        median_mass=("pl_bmasse", "median"),
+        median_radius=("pl_rade", "median"),
+        median_period=("pl_orbper", "median"),
+        median_density=("density_g_cm3", "median"),
+        median_gravity=("gravity_m_s2", "median"),
+        median_escape_velocity=("escape_velocity_km_s", "median"),
+        density_count=("density_g_cm3", "count")
+    )
+
+    summary = summary.reset_index()
+
+    # percentage of planets discovered by each method
+    summary["percentage"] = (
+        summary["planet_count"] / len(df) * 100
+    )
+
+    summary = summary.sort_values(
+        "planet_count", ascending=False
+    )
+
+    return summary.round(3).reset_index(drop=True)
